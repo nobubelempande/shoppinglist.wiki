@@ -1,0 +1,81 @@
+**SOFTWARE ARCHITECTURE**
+
+***
+
+# Introduction
+‘VIII’ is a mobile application that serves as a shopping list. It caters to many requirements such as allowing a user to populate the list with items that they wish to buy and using that list as a guide when shopping to ensure that they do not forget any important items. The system saves all previous lists. It also makes it possible for the user to share the list and notifies the user about the items that are going to expire that are still in the inventory and reminds them when they need to go for shopping again. Furthermore, the system has a functionality to recommend items that have been bought when the user creates a new list.
+This document elaborates the software architecture document for the system ‘VIII’. The system architecture is shown through views and styles which are explained in detail. 
+
+# Purpose
+The purpose of this document is to provide a highly detailed architecture of the software solution that we are implementing. The document includes a brief description of what the system does and how it has been accomplished. It details what type of architecture was used and the architecture style. A brief description of each view in the 4+1 view model to show how each component or layer in the software interact with each other. No UML diagram is shown in this document.
+
+# Architectural Representation
+
+## 4 + 1 Architecture:
+
+### Use Case View:
+-	The user interacts with the shopping list application via its View (app views coded in Java and XML files) to gain its functionalities such as adding items to, creating, naming, saving, and using a shopping list. Some of these actions, like saving or viewing a saved list; require interaction with the database server via [SQLite/Firebase] in order retrieve and update the necessary data.
+
+### Logical View:
+-	When interacting with the app to, for example, view and access a saved shopping list or simply saving one; the user class interacts with the saved shopping lists which then gets the necessary data to show details about the saved lists via the separate shopping list class. 
+[via class diagrams]
+
+### Process View:
+-	As the user interacts with the app by pressing buttons, inputting data, etc on the application’s View; the application then sends requests to the database server to get and insert data relevant to each action/functionality (like saving a shopping list created and named by the user). The database server then sends back the appropriate responses to these requests, and thus the user interface/view is then updated accordingly.
+
+### Implementation/Physical View:
+-	The user interacts with the offline mobile application via its user interface (software application views coded in Java and XML files) by pressing buttons and inputting data via typing. The User Interface Controller then processes this input with the help of the model to show the different application views on screen for the user to complete whatever desired task.  
+
+### Deployment View:
+-	When the user wants to use or access a shopping list on the mobile applications, data captured from the user’s input is passed to a controller component which then interacts with the database to retrieve this needed information. Information such as the specified list and/or its items. This is shown to the end user / client by having a user interface component which then accordingly updates the application view. 
+
+
+# Model View Controller (MVC) Architecture Type:
+-	With the Model-View-Controller architecture type, even though the code can tend to get complex at times; it still allows for easy modification, high cohesion, low coupling, and most importantly simultaneous software development amongst a team of developers. The Model is concerned with data related logic, the View is what the end user sees (UI) and the Controller is responsible for processing requests (getting data from the Model and passing it to the View). 
+-	User interacts with the mobile app with the intention of creating and saving a shopping list, for example. From the on-screen views and pages, the application’s View; the Controller then takes this input from the user (user pressing a button, entering data via text, etc) and processes it to give the application its various functionalities. 
+-	This is done by obtaining the appropriate data from the Model, which accesses the database via [SQLite/Firebase] to update and/or extract the relevant data. Using this data from the Model, the Controller will then invoke the appropriate user interface update to be done by the application’s View (via XML and Java files)
+
+# Client-Server
+> ## Client
+Users will be able to access the Shopping List offline.  Users can only deploy the app in an android device.
+
+> ## Server
+The system will be hosted on the local server in android studio. SQLite will be used as the central database server.
+
+# ARCHITECTURAL OVERVIEW
+
+## Architecture Diagram
+![high level architecture](https://user-images.githubusercontent.com/79459271/162618755-f524a8e5-049e-4ca6-9d97-d13251154f8d.jpg)
+
+ 
+
+## Architectural description
+
+> ### Shopping list app
+* 	The user creates a new shopping list by clicking a button in the homepage.
+* 	The app gives feedback to the user in the form of a new interface.
+* 	The user then enters the name of the list and can populate the list with items they wish to buy.
+* 	The user can save the list.
+* 	The system inserts the list name and the items to the database.
+* 	The database server sends a response that the data has been inserted successfully.
+* 	The system then sends feedback to the user by moving to the homepage.
+* 	The user clicks the saved list to view the items there and tick the item that they have bought. The user can also view their monthly spending.  
+* 	The system sends the request to the database.
+* 	The database sends the response which would be the list containing the items. And the total spending.
+* 	User edits the list to add price of an item, add an expiry date if it exists
+* 	System updates the database and inserts more data in the tables.
+* 	The server sends a response that the data has been added successfully.
+* 	The system sends feedback by opening a new interface called the inventory list that adds the items that have been bought.
+
+# Development tools
+The project incorporates many development tools.
+* Programming: Android Studio
+* Database: Initially it will be on Android Studio, later in the development process we will use a Virtual Machine.
+* Diagrams: Draw.io
+* Database connector: SQLite, and later we will use lamp server and PHP for the MYSQL connector.
+* Schedule: Jira
+
+***
+
+> Authors: 
+Nobubele Mpande, Delisa Dlamini, Phezile Bhengu
