@@ -15,7 +15,7 @@ The purpose of this document is to provide a highly detailed architecture of the
 
 ### Use Case View:
 
-[A description of the use-case view of the software architecture. The Use Case View is important input to the selection of the set of scenarios and/or use cases that are the focus of an iteration. It describes the set of scenarios and/or use cases that represent some significant, central functionality.]
+A description of the use-case view of the software architecture. The Use Case View is important input to the selection of the set of scenarios and/or use cases that are the focus of an iteration. It describes the set of scenarios and/or use cases that represent some significant, central functionality.
 
 Use cases:
 -	Creating a shopping list
@@ -44,7 +44,7 @@ UC 6: Editing items saved in the inventory
 
 ### Logical View:
 
-[ A description of the logical view of the architecture. Describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. Also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. Class diagrams may be included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers. ]
+A description of the logical view of the architecture. Describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. Also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. Class diagrams may be included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers. 
 
 Classes:	
 -	ShoppingList Class		
@@ -63,7 +63,7 @@ Once an item is ticked off a shopping list in use, that item (along with its det
 
 ### Process View:
 
-[A description of the process view of the architecture. Describes the tasks (processes and threads) involved in the system's execution, their interactions and configurations. Also describes the allocation of objects and classes to tasks.]
+A description of the process view of the architecture. Describes the tasks (processes and threads) involved in the system's execution, their interactions and configurations. Also describes the allocation of objects and classes to tasks.
 
 <process> CreateShoppingList 
 This process can occur multiple times for one user. Only one instance of the process per occurrence.
