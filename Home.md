@@ -14,9 +14,50 @@ The purpose of this document is to provide a highly detailed architecture of the
 ## 4 + 1 Architecture:
 
 ### Use Case View:
--	The user interacts with the shopping list application via its View (app views coded in Java and XML files) to gain its functionalities such as adding items to, creating, naming, saving, and using a shopping list. Some of these actions, like saving or viewing a saved list; require interaction with the database server via [SQLite/Firebase] in order retrieve and update the necessary data.
+
+[A description of the use-case view of the software architecture. The Use Case View is important input to the selection of the set of scenarios and/or use cases that are the focus of an iteration. It describes the set of scenarios and/or use cases that represent some significant, central functionality.]
+
+Use cases:
+-	Creating a shopping list
+-	Adding items to a shopping list
+-	Using a saved/created shopping list
+-	Deleting a saved shopping list
+-	Saving items from shopping lists in an inventory
+-	Editing items saved in the inventory
+These use cases are initiated by an actor, the user.
+
+Architecturally Significant Use Cases:
+UC 1: Creating a shopping list
+-	This use case describes how the user creates a shopping list using the application. A unique name is given by the user to save and identify the shopping list. The actor starting this use case is the user.
+UC 2: Adding items to a shopping list
+-	This use case allows the user to add items to his/her shopping list, in order to use said shopping list. The actor starting this use case is the user.
+UC 3: Using a saved/created shopping list
+-	This use case allows the user to use an already created (and saved) shopping list. The user will be able to tick off items from the shopping list in use. The actor starting this use case is the user.
+UC 4: Deleting a saved shopping list
+-	This use case describes how the user can remove a saved shopping list. The actor starting this use case is the user.
+UC 5: Saving items from shopping lists in an inventory
+-	This use case describes how the user can save items ticked off from shopping lists into an inventory. After using a shopping list, if the user chooses to, items that have been ticked off are then added and saved in the inventory. The actor starting this use case is the user.
+UC 6: Editing items saved in the inventory
+-	This use case allows the user to edit details about the items saved in the inventory. These details include the item’s price, it’s quantity in the inventory and the item’s expiration date. The user is the actor for this use case.
+
+
 
 ### Logical View:
+
+[ A description of the logical view of the architecture. Describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. Also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. Class diagrams may be included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers. ]
+
+Classes:	
+-	ShoppingList Class		
+Interacts with the Item class when items are added to each shopping list. It also allows saving of the different shopping lists in the DB. Unique names are used to uniquely identify the shopping lists.
+
+-	Item Class			
+This class interacts with both the Shopping list and Inventory classes. When items are added to each shopping list, a record of the item is kept to keep track of the different details of the item (quantity, price and expiration date).
+
+
+-	Inventory Class		
+Once an item is ticked off a shopping list in use, that item (along with its details) is added to the inventory and hence this class keeps track of said items 
+
+
 -	When interacting with the app to, for example, view and access a saved shopping list or simply saving one; the user class interacts with the saved shopping lists which then gets the necessary data to show details about the saved lists via the separate shopping list class. 
 [via class diagrams]
 
