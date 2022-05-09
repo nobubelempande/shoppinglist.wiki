@@ -83,6 +83,9 @@ There can only be one instance of this process. But this process can occur multi
 -	The user interacts with the offline mobile application via its user interface (software application views coded in Java and XML files) by pressing buttons and inputting data via typing. The User Interface Controller then processes this input with the help of the model to show the different application views on screen for the user to complete whatever desired task.  
 
 ### Deployment View:
+
+A description of the deployment view of the architecture Describes the various physical nodes for the most typical platform configurations. Also describes the allocation of tasks (from the Process View) to the physical nodes.
+
 -	When the user wants to use or access a shopping list on the mobile applications, data captured from the user’s input is passed to a controller component which then interacts with the database to retrieve this needed information. Information such as the specified list and/or its items. This is shown to the end user / client by having a user interface component which then accordingly updates the application view. 
 
 
