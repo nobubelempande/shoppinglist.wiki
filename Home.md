@@ -65,18 +65,21 @@ Once an item is ticked off a shopping list in use, that item (along with its det
 
 [A description of the process view of the architecture. Describes the tasks (processes and threads) involved in the system's execution, their interactions and configurations. Also describes the allocation of objects and classes to tasks.]
 
-<<process>> CreateShoppingList 
+<process> CreateShoppingList 
 This process can occur multiple times for one user. Only one instance of the process per occurrence.
 
-<<process>> UseShoppingList
+<process> UseShoppingList
 One instance of the process when the user uses a shopping list. The user can only use one shopping list at a time.
 
-<<process>> AddToInventory
+<process> AddToInventory
 There can only be one instance of this process. But this process can occur multiple times when multiple items are added from different shopping lists. Only one set of a singular item or multiple items can be added to the inventory at a time.
 
 -	As the user interacts with the app by pressing buttons, inputting data, etc on the application’s View; the application then sends requests to the database server to get and insert data relevant to each action/functionality (like saving a shopping list created and named by the user). The database server then sends back the appropriate responses to these requests, and thus the user interface/view is then updated accordingly.
 
 ### Implementation/Physical View:
+
+-	The software application is to be deployed on an android phone (supporting version [?] or later) and the server is a local database embedded within the application because the application will generally be used offline. 
+
 -	The user interacts with the offline mobile application via its user interface (software application views coded in Java and XML files) by pressing buttons and inputting data via typing. The User Interface Controller then processes this input with the help of the model to show the different application views on screen for the user to complete whatever desired task.  
 
 ### Deployment View:
