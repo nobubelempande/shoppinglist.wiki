@@ -2,18 +2,18 @@
 
 ***
 
-# INTRODUCTION
+# Introduction
 
 ‘VIII’ is a mobile application that serves as a shopping list. It caters to many requirements such as allowing a user to populate the list with items that they wish to buy and using that list as a guide when shopping to ensure that they do not forget any important items. The system saves all previous lists. It also makes it possible for the user to share the list and notifies the user about the items that are going to expire that are still in the inventory and reminds them when they need to go for shopping again. Furthermore, the system has a functionality to recommend items that have been bought when the user creates a new list.
 This document elaborates the software architecture document for the system ‘VIII’. The system architecture is shown through views and styles which are explained in detail. 
 
-# PURPOSE
+# Purpose
 
 The purpose of this document is to provide a highly detailed architecture of the software solution that we are implementing. The document includes a brief description of what the system does and how it has been accomplished. It details what type of architecture was used and the architecture style. A brief description of each view in the 4+1 view model to show how each component or layer in the software interact with each other. No UML diagram is shown in this document.
 
 # 4 + 1 ARCHITECTURE
 
-## USE CASE VIEW:
+> ## USE CASE VIEW:
 
 A description of the use-case view of the software architecture. The Use Case View is important input to the selection of the set of scenarios and/or use cases that are the focus of an iteration. It describes the set of scenarios and/or use cases that represent some significant, central functionality.
 
@@ -41,11 +41,11 @@ UC 6: Editing items saved in the inventory
 -	This use case allows the user to edit details about the items saved in the inventory. These details include the item’s price, it’s quantity in the inventory and the item’s expiration date. The user is the actor for this use case.
 
 
-### Use Case Diagram:
+** Use Case Diagram:**
 
 
 
-## LOGICAL VIEW:
+> ## Logical View:
 
 A description of the logical view of the architecture. Describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. Also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. Class diagrams may be included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers. 
 
@@ -65,14 +65,14 @@ Once an item is ticked off a shopping list in use, that item (along with its det
 [via class diagrams]
 
 
-### State Diagram:
+**State Diagram:**
 
 
-### Class Diagram:
+**Class Diagram:**
 
 
 
-## PROCESS VIEW:
+> ## Process View:
 
 A description of the process view of the architecture. Describes the tasks (processes and threads) involved in the system's execution, their interactions and configurations. Also describes the allocation of objects and classes to tasks.
 
@@ -119,32 +119,32 @@ There can only be one instance of this process. But this process can occur multi
 
 
 
-### Activity Diagram:
+** Activity Diagram:**
 
 
 
-## IMPLEMENTATION/PHYSICAL VIEW:
+> ## Implementation/Physical View:
 
 -	The software application is to be deployed on an android phone (supporting version [?] or later) and the server is a local database embedded within the application because the application will generally be used offline. 
 
 -	The user interacts with the offline mobile application via its user interface (software application views coded in Java and XML files) by pressing buttons and inputting data via typing. The User Interface Controller then processes this input with the help of the model to show the different application views on screen for the user to complete whatever desired task.  
 
 
-### Deployment Diagram:
+**Deployment Diagram:**
 
 ![Deployement Diagram drawio](https://user-images.githubusercontent.com/79459271/169659804-decbae70-f1e5-46c6-9b2c-f4069d5bf8c3.png)
 
 
 
 
-## DEVELOPMENT VIEW:
+> ## Development view:
 
-A description of the deployment view of the architecture Describes the various physical nodes for the most typical platform configurations. Also describes the allocation of tasks (from the Process View) to the physical nodes.
+A description of the development view of the architecture Describes the various physical nodes for the most typical platform configurations. Also describes the allocation of tasks (from the Process View) to the physical nodes.
 
 -	When the user wants to use or access a shopping list on the mobile applications, data captured from the user’s input is passed to a controller component which then interacts with the database to retrieve this needed information. Information such as the specified list and/or its items. This is shown to the end user / client by having a user interface component which then accordingly updates the application view.
 
 
-### Component Diagram:
+**Component Diagram:**
 
 ![Component Diagram drawio](https://user-images.githubusercontent.com/79459271/169659808-c3dfb1ea-1b90-4eeb-8fb0-c41de8513710.png)
 
