@@ -137,4 +137,4 @@ The project incorporates many development tools.
 ***
 
 > Authors: 
-Nobubele Mpande, Delisa Dlamini, Phezile Bhengu
+Nobubele Mpande, Delisa Dlamini, Phezile Bhengu, Anderson Moyo
