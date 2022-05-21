@@ -9,11 +9,11 @@ This document elaborates the software architecture document for the system ‘VI
 # Purpose
 The purpose of this document is to provide a highly detailed architecture of the software solution that we are implementing. The document includes a brief description of what the system does and how it has been accomplished. It details what type of architecture was used and the architecture style. A brief description of each view in the 4+1 view model to show how each component or layer in the software interact with each other. No UML diagram is shown in this document.
 
-# Architectural Representation
+# 4 + 1 ARCHITECTURE
 
-## 4 + 1 Architecture:
+## Use Case View::
 
-### Use Case View:
+### DESCRIPTION:
 
 A description of the use-case view of the software architecture. The Use Case View is important input to the selection of the set of scenarios and/or use cases that are the focus of an iteration. It describes the set of scenarios and/or use cases that represent some significant, central functionality.
 
@@ -41,8 +41,15 @@ UC 6: Editing items saved in the inventory
 -	This use case allows the user to edit details about the items saved in the inventory. These details include the item’s price, it’s quantity in the inventory and the item’s expiration date. The user is the actor for this use case.
 
 
+### DIAGRAM:
 
-### Logical View:
+
+
+
+## Logical View:
+
+
+### DESCRIPTION:
 
 A description of the logical view of the architecture. Describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. Also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. Class diagrams may be included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers. 
 
@@ -61,7 +68,18 @@ Once an item is ticked off a shopping list in use, that item (along with its det
 -	When interacting with the app to, for example, view and access a saved shopping list or simply saving one; the user class interacts with the saved shopping lists which then gets the necessary data to show details about the saved lists via the separate shopping list class. 
 [via class diagrams]
 
-### Process View:
+
+### STATE DIAGRAM:
+
+
+### CLASS DIAGRAM:
+
+
+
+## Process View:
+
+
+### DESCRIPTION:
 
 A description of the process view of the architecture. Describes the tasks (processes and threads) involved in the system's execution, their interactions and configurations. Also describes the allocation of objects and classes to tasks.
 
@@ -76,18 +94,77 @@ There can only be one instance of this process. But this process can occur multi
 
 -	As the user interacts with the app by pressing buttons, inputting data, etc on the application’s View; the application then sends requests to the database server to get and insert data relevant to each action/functionality (like saving a shopping list created and named by the user). The database server then sends back the appropriate responses to these requests, and thus the user interface/view is then updated accordingly.
 
-### Implementation/Physical View:
+
+### SEQUENCE DIAGRAM:
+
+* activityAddShoppingList
+
+![activityAddShoppingList drawio](https://user-images.githubusercontent.com/79459271/169660153-95e1dc16-3ef7-47e6-b7a3-a12b7defce59.png)
+
+
+
+
+* activityAddItemsToShoppingList
+
+
+![activityAddItemsToShoppingList drawio](https://user-images.githubusercontent.com/79459271/169660178-19789a22-2f08-4ab2-8aac-a789863af2ef.png)
+
+
+
+* UseList
+
+![UseList drawio(1)](https://user-images.githubusercontent.com/79459271/169659776-a44cba4b-19a3-4242-a5d5-25764ff55d7a.png)
+
+
+* ViewItemInventory
+
+![ViewItemInventory drawio drawio](https://user-images.githubusercontent.com/79459271/169659783-5489db76-4e3c-442b-9efb-65fc3a2919dd.png)
+
+
+* ViewStatistics
+
+![ViewStatistics drawio drawio](https://user-images.githubusercontent.com/79459271/169659795-c799d862-ef17-465b-aef7-aa1b741341b5.png)
+
+
+
+### ACTIVITY DIAGRAM:
+
+
+
+## Implementation/Physical View:
+
+
+### DESCRIPTION:
 
 -	The software application is to be deployed on an android phone (supporting version [?] or later) and the server is a local database embedded within the application because the application will generally be used offline. 
 
 -	The user interacts with the offline mobile application via its user interface (software application views coded in Java and XML files) by pressing buttons and inputting data via typing. The User Interface Controller then processes this input with the help of the model to show the different application views on screen for the user to complete whatever desired task.  
 
-### Deployment View:
+
+### DEPLOYMENT DIAGRAM:
+
+![Deployement Diagram drawio](https://user-images.githubusercontent.com/79459271/169659804-decbae70-f1e5-46c6-9b2c-f4069d5bf8c3.png)
+
+
+
+
+## Development View:
+
+
+### DESCRIPTION:
 
 A description of the deployment view of the architecture Describes the various physical nodes for the most typical platform configurations. Also describes the allocation of tasks (from the Process View) to the physical nodes.
 
--	When the user wants to use or access a shopping list on the mobile applications, data captured from the user’s input is passed to a controller component which then interacts with the database to retrieve this needed information. Information such as the specified list and/or its items. This is shown to the end user / client by having a user interface component which then accordingly updates the application view. 
+-	When the user wants to use or access a shopping list on the mobile applications, data captured from the user’s input is passed to a controller component which then interacts with the database to retrieve this needed information. Information such as the specified list and/or its items. This is shown to the end user / client by having a user interface component which then accordingly updates the application view.
 
+
+### COMPONENT DIAGRAM:
+
+![Component Diagram drawio](https://user-images.githubusercontent.com/79459271/169659808-c3dfb1ea-1b90-4eeb-8fb0-c41de8513710.png)
+
+
+
+# ARCHITECTURAL OVERVIEW
 
 # Model View Controller (MVC) Architecture Type:
 -	With the Model-View-Controller architecture type, even though the code can tend to get complex at times; it still allows for easy modification, high cohesion, low coupling, and most importantly simultaneous software development amongst a team of developers. The Model is concerned with data related logic, the View is what the end user sees (UI) and the Controller is responsible for processing requests (getting data from the Model and passing it to the View). 
@@ -100,8 +177,6 @@ Users will be able to access the Shopping List offline.  Users can only deploy t
 
 > ## Server
 The system will be hosted on the local server in android studio. SQLite will be used as the central database server.
-
-# ARCHITECTURAL OVERVIEW
 
 ## Architecture Diagram
 ![high level architecture](https://user-images.githubusercontent.com/79459271/162618755-f524a8e5-049e-4ca6-9d97-d13251154f8d.jpg)
