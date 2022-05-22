@@ -41,7 +41,10 @@ UC 6: Editing items saved in the inventory
 -	This use case allows the user to edit details about the items saved in the inventory. These details include the item’s price, it’s quantity in the inventory and the item’s expiration date. The user is the actor for this use case.
 
 
-** Use Case Diagram:**
+**Use Case Diagram:**
+
+![USE CASE DIAGRAM drawio](https://user-images.githubusercontent.com/79459271/169687647-44e4e6e1-0e04-4584-abb0-9fff653e953e.png)
+
 
 
 
@@ -67,9 +70,14 @@ Once an item is ticked off a shopping list in use, that item (along with its det
 
 **State Diagram:**
 
+![state diagram for the whole system](https://user-images.githubusercontent.com/79459271/169687659-81803bda-1f4f-4123-b0e3-8afb1bfd5a5a.png)
+
+
 
 **Class Diagram:**
 
+
+![Class diagram (1)](https://user-images.githubusercontent.com/79459271/169687668-ce120a91-06c4-4e54-9cdb-5a356ccbb514.png)
 
 
 > ## Process View:
@@ -119,7 +127,17 @@ There can only be one instance of this process. But this process can occur multi
 
 
 
-** Activity Diagram:**
+**Activity Diagram:**
+
+![Add and Update Items](https://user-images.githubusercontent.com/79459271/169687695-487bf268-ac5f-4255-b5fa-dd500e073aa7.png)
+
+
+![Create List Name](https://user-images.githubusercontent.com/79459271/169687721-cdd081a8-818a-485a-8159-553a8997963d.png)
+
+
+* View Inventory and statistics
+
+![View Inventory and statistic](https://user-images.githubusercontent.com/79459271/169687747-cc4954ba-4d7e-40cd-a742-346dbddab97c.png)
 
 
 
