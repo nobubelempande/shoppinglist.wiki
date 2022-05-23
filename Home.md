@@ -123,7 +123,9 @@ There can only be one instance of this process. But this process can occur multi
 
 * ViewStatistics
 
-![ViewStatistics drawio drawio](https://user-images.githubusercontent.com/79459271/169659795-c799d862-ef17-465b-aef7-aa1b741341b5.png)
+![ViewStatistics drawio drawio](https://user-images.githubusercontent.com/79459271/169794959-83262c8f-ca11-424a-a581-b2cc335b6155.png)
+
+
 
 
 
