@@ -210,7 +210,7 @@ The system will be hosted on the local server in android studio. SQLite will be 
 # Development tools
 The project incorporates many development tools.
 * Programming: Android Studio
-* Database: Initially it will be on Android Studio, later in the development process we will use a Virtual Machine.
+* Database: Initially it will be on Android Studio, a local database.
 * Diagrams: Draw.io
 * Database connector: SQLite, and later we will use lamp server and PHP for the MYSQL connector.
 * Schedule: Jira
