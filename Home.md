@@ -9,7 +9,7 @@ This document elaborates the software architecture document for the system ‘VI
 
 # Purpose
 
-The purpose of this document is to provide a highly detailed architecture of the software solution that we are implementing. The document includes a brief description of what the system does and how it has been accomplished. It details what type of architecture was used and the architecture style. A brief description of each view in the 4+1 view model to show how each component or layer in the software interact with each other. No UML diagram is shown in this document.
+The purpose of this document is to provide a highly detailed architecture of the software solution that we are implementing. The document includes a brief description of what the system does and how it has been accomplished. It details what type of architecture was used and the architecture style. A brief description of each view in the 4+1 view model to show how each component or layer in the software interact with each other including UML diagrams for each view.
 
 # 4 + 1 ARCHITECTURE
 
