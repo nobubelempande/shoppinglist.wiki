@@ -1,6 +1,3 @@
-**SOFTWARE ARCHITECTURE**
-
-***
 
 # Introduction
 
