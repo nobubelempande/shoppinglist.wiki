@@ -13,3 +13,6 @@
 # Sprint 4
 
 > 
+
+> Authors: 
+Nobubele Mpande,Phezile Bhengu, Anderson Moyo, Siphiwe Sekgube
