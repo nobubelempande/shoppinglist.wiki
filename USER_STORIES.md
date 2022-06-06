@@ -51,9 +51,9 @@ Given   I am on the “Home” page
 
 When   I click on the “Add” button
 
-And    I enter the quantity I want on the pop up prompt
+And    I enter the name in the pop up
 
-Then    I will successfully added my item quantity.
+Then    I will successfully add a name to my shopping list.
 
 
 
