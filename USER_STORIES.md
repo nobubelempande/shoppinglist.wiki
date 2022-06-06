@@ -176,10 +176,56 @@ Then  I will successfully be able to view and use said old list.
 
 # SPRINT 4
 
-> User Story 3:  As a user , I can select category of the item so that I can know which category the item I'm buying is in.
+> User Story 1:  As a user , I can select category of the item so that I can know which category the item I'm buying is in.
 
 Given I am on the “Item Category” page
 
 When  I select a category of which I would like to view the purchased items of.
 
 Then  I will successfully be able to view the items of said category of which I have purchased previously.
+
+
+> User Story 2:  As a user , I can view a bar graph so that I can view the amount spent per category.
+
+Given I am on the “Inventory fragment” page
+
+When  I swipe to the statistics tab.
+
+And   I click on the bar chart option
+
+Then  I will successfully be able to view a bar chart of the purchased items per category.
+
+
+> User Story 3:  As a user , I can go to the settings page so that I can change the theme of the app.
+
+Given I am on the “Home” page
+
+When  I click on the icon of the page.
+
+And   I click on the switch.
+
+Then  I will successfully be able to change the theme of the app.
+
+> User Story 4:  As a user , I can set reminders so that I will be reminder of when I want to use a list.
+
+Given I am on the “Home” page
+
+When  I click on the notifications button.
+
+Then  I will successfully be able to view and create notifications that I have yet to or previously set.
+
+> User Story 5:  As a user , I can create a sharable pdf of the list, so that I can export my list to various people.
+
+Given I am on the “Home” page
+
+When  I click on the list I want to export.
+
+And   I click on the share list button
+
+Then  I will successfully be able to create a pdf of the list and be able to export that pdf through various means.
+
+
+
+
+
+
