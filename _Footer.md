@@ -73,15 +73,60 @@ Given   I am on the “Home” page
 
 When   I click on the “Add” button
 
-And    I enter the list date  for the list
+And    I enter the list date of the list created
 
-Then    I will successfully created my list.
+Then    I will successfully have added the list date of use.
 
 User Story 5: As a user , I can add expiration date so that I know when the item will expire.
 
+Given  I am on the "Item" page
+
+When   I check the checkbox of the item i want to purchase
+
+And    I enter the expiry date of the item on the proper prompt displayed
+
+Then    I will successfully have added the expiry date of the item I bought.
+
 Sprint 3
 User Story 1: As a user , I can view Pie chart so that I can later track my spending.
+
+Given  I am on the “Home” page
+
+When   I click on the “Inventory” button/Icon
+
+And    I select Statistics on the tab and click pie chart
+
+Then    I will successfully viewed the pie chart.
+
 User Story 2: As a user, I can view Old list so that I can re-use them when I want to.
+
+Given I am on the “Home” page
+
+When  I swipe right to the old list fragment
+
+And   I click on an old list
+
+Then  I will successfully be able to view and use said old list.
+
+
+
+
 User Story 3:  As a user , I can select category of the item so that I can know which category the item I'm buying is in.
-User Story 4: As a user,  
-User Story 5: 
+
+Given I am on the “Item Category” page
+
+When  I select a category of which I would like to view the purchased items of.
+
+Then  I will successfully be able to view the items of said category of which I have purchased previously.
+
+User Story 4: As a user, I can use and apk, so that I can use the app on my phone.
+
+Given I have an android phone
+
+When  I download the app
+
+And   I open the app
+
+Then  I will successfully be able to use the app on my phone.
+
+User Story 5: As a user, I can
