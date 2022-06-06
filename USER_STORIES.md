@@ -40,16 +40,14 @@ Then    I will successfully added my item quantity.
 
 Given   I am on the “Item” page
 
-When   I click on the “Add” button
+When   I add the price and the category
 
-And    I enter the quantity I want on the pop up prompt
-
-Then    I will successfully added my item quantity.
+Then    I will successfully add the item to an inventory list.
 
 
 > User Story 5 : As a user, I can name my shopping list so that I can add item to it.
 
-Given   I am on the “Item” page
+Given   I am on the “Home” page
 
 When   I click on the “Add” button
 
