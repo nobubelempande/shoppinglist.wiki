@@ -42,6 +42,28 @@ UC 6: Editing items saved in the inventory
 
 ![USE CASE DIAGRAM drawio](https://user-images.githubusercontent.com/79459271/169687647-44e4e6e1-0e04-4584-abb0-9fff653e953e.png)
 
+> Statistics use case
+![GRAPH drawio](https://user-images.githubusercontent.com/79459271/172150519-ff4905c3-b6ae-43f0-9565-03da0deebc02.png)
+
+> Exporting use case
+![PDF drawio](https://user-images.githubusercontent.com/79459271/172150658-5fbdeb21-88da-4b5f-b574-f433aef4f656.png)
+
+> Items by category use case
+![recomend drawio](https://user-images.githubusercontent.com/79459271/172150840-9c311a0f-8705-498f-906f-d061023dab16.png)
+
+> Change theme use case
+![THEME](https://user-images.githubusercontent.com/79459271/172151023-afbe7c8e-f130-4961-bb26-4b6d65e066fb.png)
+
+
+> Reminders use case
+![remind drawio](https://user-images.githubusercontent.com/79459271/172151114-25be4deb-c37b-4079-b4a2-69f3fbe800f7.png)
+
+
+
+
+
+
+
 
 
 
