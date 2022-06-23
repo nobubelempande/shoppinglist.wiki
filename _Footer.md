@@ -1,1 +1,0 @@
-Authors: Phezile Bhengu. Kleinboy Mthimunye, Nobubele Mpande, Takunda Danha, Anderson Moyo, Siphiwe Sekgube, Padisho Kekana
